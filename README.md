@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.svg" alt="Muhammad Muneeb Ur Rehman banner" width="100%" /></p>
+
 <h1 align="center">Hi, I'm Muhammad Muneeb Ur Rehman 👋</h1>
 <p align="center"><i>Telecommunication Engineer | Project Manager | Cybersecurity and Embedded Systems</i></p>
 

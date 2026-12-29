@@ -49,11 +49,11 @@
 
 | Years | |
 |---|---|
-| 2025&nbsp;–&nbsp;now | **MSc Electrical Engineering**, Foundation University, Rawalpindi |
-| 2024&nbsp;–&nbsp;now | **Project Officer**, Defence Forces of Pakistan |
-| 2019&nbsp;–&nbsp;2023 | **Research Engineer**, Defence Forces of Pakistan |
+| 2025&nbsp;to&nbsp;now | **MSc Electrical Engineering**, Foundation University, Rawalpindi |
+| 2024&nbsp;to&nbsp;now | **Project Officer**, Defence Forces of Pakistan |
+| 2019&nbsp;to&nbsp;2023 | **Research Engineer**, Defence Forces of Pakistan |
 | 2018 | **Network Engineer**, Special Communication Organization |
-| 2013&nbsp;–&nbsp;2017 | **BSc Telecommunication Engineering**, Military College of Signals, NUST. Thesis: multi-band antenna for WLAN/WiMAX and C-band |
+| 2013&nbsp;to&nbsp;2017 | **BSc Telecommunication Engineering**, Military College of Signals, NUST. Thesis: multi-band antenna for WLAN/WiMAX and C-band |
 
 <details>
 <summary><b>🔐 Courses and certificates (click to open)</b></summary>

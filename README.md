@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://iam-muneeb-ur-rehman.github.io/"><img src="https://img.shields.io/badge/Portfolio-0E161D?style=for-the-badge&logo=googlechrome&logoColor=3FC1B7" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/muhammad-muneeb-ur-rehman-04a14235a/"><img src="https://img.shields.io/badge/LinkedIn-0E161D?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://github.com/iam-muneeb-ur-rehman/Python"><img src="https://img.shields.io/badge/Python_programs-0E161D?style=for-the-badge&logo=python&logoColor=3FC1B7" alt="Python programs"></a>
+  <a href="https://github.com/iam-muneeb-ur-rehman/Python"><img src="https://img.shields.io/badge/567_Python_programs-0E161D?style=for-the-badge&logo=python&logoColor=3FC1B7" alt="567 Python programs"></a>
   <img src="https://komarev.com/ghpvc/?username=iam-muneeb-ur-rehman&label=Profile+views&color=0E6E6A&style=for-the-badge" alt="Profile views">
 </p>
 
@@ -49,11 +49,11 @@
 
 | Years | |
 |---|---|
-| 2025 – now | **MSc Electrical Engineering**, Foundation University, Rawalpindi |
-| 2024 – now | **Project Officer**, Defence Forces of Pakistan |
-| 2019 – 2023 | **Research Engineer**, Defence Forces of Pakistan |
+| 2025&nbsp;–&nbsp;now | **MSc Electrical Engineering**, Foundation University, Rawalpindi |
+| 2024&nbsp;–&nbsp;now | **Project Officer**, Defence Forces of Pakistan |
+| 2019&nbsp;–&nbsp;2023 | **Research Engineer**, Defence Forces of Pakistan |
 | 2018 | **Network Engineer**, Special Communication Organization |
-| 2013 – 2017 | **BSc Telecommunication Engineering**, Military College of Signals, NUST. Thesis: multi-band antenna for WLAN/WiMAX and C-band |
+| 2013&nbsp;–&nbsp;2017 | **BSc Telecommunication Engineering**, Military College of Signals, NUST. Thesis: multi-band antenna for WLAN/WiMAX and C-band |
 
 <details>
 <summary><b>🔐 Courses and certificates (click to open)</b></summary>

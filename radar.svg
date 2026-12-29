@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="Muhammad Muneeb Ur Rehman, telecommunication engineer: radar, embedded systems, cybersecurity and machine learning">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.n{font:700 50px "Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-1px;fill:#e6ecf0}
+.l{font-size:11px;letter-spacing:.4px;fill:#94a3ae}
+.r{fill:none;stroke:#1d3b40}
+.s{animation:spin 6s linear infinite}
+.b{fill:#ff7a45;animation:blip 6s linear infinite}
+.p{fill:none;stroke:#ff7a45;animation:ping 6s ease-out infinite}
+.d{fill:#3fc1b7;animation:pulse 2s ease-in-out infinite}
+.k{fill:#ff7a45;animation:caret 1s steps(1) infinite}
+.t{animation:show 16s linear infinite}
+.t2,.c2{animation-delay:-12s}.t3,.c3{animation-delay:-8s}.t4,.c4{animation-delay:-4s}
+.c1{animation:a 16s infinite}.c2{animation:e 16s infinite -12s}.c3{animation:i 16s infinite -8s}.c4{animation:o 16s infinite -4s}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes blip{0%{opacity:1}65%,100%{opacity:.25}}
+@keyframes ping{0%{transform:scale(1);opacity:.9}20%,100%{transform:scale(4);opacity:0}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes caret{50%{opacity:0}}
+@keyframes show{0%,24.9%{opacity:1}25%,100%{opacity:0}}
+@keyframes a{0%{transform:none;animation-timing-function:steps(26)}10%,20%{transform:translateX(296px);animation-timing-function:steps(26)}24%,100%{transform:none}}
+@keyframes e{0%{transform:none;animation-timing-function:steps(28)}10%,20%{transform:translateX(319px);animation-timing-function:steps(28)}24%,100%{transform:none}}
+@keyframes i{0%{transform:none;animation-timing-function:steps(30)}10%,20%{transform:translateX(342px);animation-timing-function:steps(30)}24%,100%{transform:none}}
+@keyframes o{0%{transform:none;animation-timing-function:steps(34)}10%,20%{transform:translateX(388px);animation-timing-function:steps(34)}24%,100%{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.t{opacity:0}.t1{opacity:1}.c1{transform:translateX(296px)}}
+</style>
+<rect width="900" height="300" rx="14" fill="#0a1117"/>
+<g class="m">
+<circle class="d" cx="62" cy="58" r="4"/>
+<text x="76" y="62" font-size="12" letter-spacing="1.5" fill="#94a3ae">PAKISTAN · IN THE FIELD SINCE 2018</text>
+</g>
+<text class="n" x="54" y="126">Muhammad Muneeb</text>
+<text class="n" x="54" y="182">Ur Rehman<tspan fill="#ff7a45">.</tspan></text>
+<g class="m" font-size="19" fill="#3fc1b7">
+<text x="56" y="236" fill="#5a6773">&gt;</text>
+<svg x="78" y="214" width="430" height="34">
+<g class="t t1"><text y="22" textLength="296">Telecommunication Engineer</text><g class="c1"><path d="M0 0h430v34H0z" fill="#0a1117"/><path class="k" d="M2 5h9v21H2z"/></g></g>
+<g class="t t2"><text y="22" textLength="319">Radar &amp; Surveillance Systems</text><g class="c2"><path d="M0 0h430v34H0z" fill="#0a1117"/><path class="k" d="M2 5h9v21H2z"/></g></g>
+<g class="t t3"><text y="22" textLength="342">Embedded &amp; Automotive Security</text><g class="c3"><path d="M0 0h430v34H0z" fill="#0a1117"/><path class="k" d="M2 5h9v21H2z"/></g></g>
+<g class="t t4"><text y="22" textLength="388">Machine Learning for Safer Systems</text><g class="c4"><path d="M0 0h430v34H0z" fill="#0a1117"/><path class="k" d="M2 5h9v21H2z"/></g></g>
+</svg>
+</g>
+<g transform="translate(722 150)">
+<circle r="126" fill="#0d1a20"/>
+<circle class="r" r="126" stroke-width="2"/><circle class="r" r="94"/><circle class="r" r="63"/><circle class="r" r="31"/>
+<path class="r" d="M-126 0h252M0-126v252M-89-89L89 89M89-89L-89 89" stroke-opacity=".6"/>
+<circle r="119" fill="none" stroke="#3fc1b7" stroke-opacity=".45" stroke-width="6" stroke-dasharray="1 9.385"/>
+<g class="s">
+<path id="w" d="M0 0V-126A126 126 0 0 0-13.2-125.3Z" fill="#3fc1b7" opacity=".42"/>
+<use href="#w" transform="rotate(-6)" opacity=".85"/><use href="#w" transform="rotate(-12)" opacity=".7"/><use href="#w" transform="rotate(-18)" opacity=".56"/><use href="#w" transform="rotate(-24)" opacity=".43"/><use href="#w" transform="rotate(-30)" opacity=".31"/><use href="#w" transform="rotate(-36)" opacity=".2"/><use href="#w" transform="rotate(-42)" opacity=".11"/><use href="#w" transform="rotate(-48)" opacity=".05"/>
+<path d="M0 0V-126" stroke="#7ff0e6" stroke-width="2"/>
+</g>
+<g class="m l">
+<g transform="translate(40 -57)"><circle class="p" r="4" style="animation-delay:-5.42s"/><circle class="b" r="4" style="animation-delay:-5.42s"/><text x="9" y="4">RADAR</text></g>
+<g transform="translate(84 8)"><circle class="p" r="4" style="animation-delay:-4.42s"/><circle class="b" r="4" style="animation-delay:-4.42s"/><text x="-15" y="19" text-anchor="middle">RF / ANTENNA</text></g>
+<g transform="translate(38 66)"><circle class="p" r="4" style="animation-delay:-3.5s"/><circle class="b" r="4" style="animation-delay:-3.5s"/><text x="-8" y="19" text-anchor="middle">CYBERSECURITY</text></g>
+<g transform="translate(-34 49)"><circle class="p" r="4" style="animation-delay:-2.42s"/><circle class="b" r="4" style="animation-delay:-2.42s"/><text x="-9" y="4" text-anchor="end">CCTV</text></g>
+<g transform="translate(-81 -22)"><circle class="p" r="4" style="animation-delay:-1.25s"/><circle class="b" r="4" style="animation-delay:-1.25s"/><text x="8" y="19" text-anchor="middle">EMBEDDED</text></g>
+<g transform="translate(-21 -45)"><circle class="p" r="4" style="animation-delay:-.42s"/><circle class="b" r="4" style="animation-delay:-.42s"/><text x="-9" y="4" text-anchor="end">ML</text></g>
+</g>
+</g>
+</svg>

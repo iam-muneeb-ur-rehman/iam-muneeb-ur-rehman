@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" role="img" aria-label="Animation: messages travel along a car's CAN bus and a detector flags the one that does not belong">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.f{animation:go 12s linear infinite}
+.f rect{fill:#10302f;stroke:#3fc1b7}
+.f text{font-size:13px;fill:#c9f3ee}
+.x{animation:bad 12s linear infinite -4s}
+.x rect{fill:#10302f;stroke:#3fc1b7;animation:hot 12s linear infinite -4s}
+.x text{font-size:13px;fill:#e6ecf0}
+.g{stroke:#3fc1b7;animation:gate 12s linear infinite -4s}
+.w{fill:#ff7a45;animation:warn 12s linear infinite -4s}
+.v{stroke:#7ff0e6;animation:scan 1.6s ease-in-out infinite alternate}
+@keyframes go{from{transform:translate(-110px,0)}to{transform:translate(910px,0)}}
+@keyframes bad{0%{transform:translate(-110px,0)}57%{transform:translate(471px,0)}64%{transform:translate(535px,48px);opacity:1}86%{transform:translate(590px,48px);opacity:1}93%,100%{transform:translate(608px,48px);opacity:0}}
+@keyframes hot{0%,56%{fill:#10302f;stroke:#3fc1b7}58%,100%{fill:#4a2010;stroke:#ff7a45}}
+@keyframes gate{0%,56%{stroke:#3fc1b7}58%,84%{stroke:#ff7a45}90%,100%{stroke:#3fc1b7}}
+@keyframes warn{0%,56%{opacity:0}58%,84%{opacity:1}90%,100%{opacity:0}}
+@keyframes scan{from{transform:translate(0,0)}to{transform:translate(0,44px)}}
+@media (prefers-reduced-motion:reduce){*{animation-play-state:paused!important}}
+</style>
+<rect width="900" height="180" rx="14" fill="#0a1117"/>
+<path d="M0 66H900M0 106H900" stroke="#26343f" stroke-width="3"/>
+<g font-size="11" fill="#94a3ae" letter-spacing="1"><text x="24" y="54">CAN_H</text><text x="24" y="126">CAN_L</text><text x="24" y="158">IN-VEHICLE NETWORK TRAFFIC</text></g>
+<g class="f"><rect y="73" width="96" height="26" rx="5"/><text x="12" y="91">1A4 0F 22</text></g>
+<g class="f" style="animation-delay:-2s"><rect y="73" width="96" height="26" rx="5"/><text x="12" y="91">0D0 80 10</text></g>
+<g class="f" style="animation-delay:-6s"><rect y="73" width="96" height="26" rx="5"/><text x="12" y="91">244 00 3C</text></g>
+<g class="f" style="animation-delay:-8s"><rect y="73" width="96" height="26" rx="5"/><text x="12" y="91">316 05 21</text></g>
+<g class="f" style="animation-delay:-10s"><rect y="73" width="96" height="26" rx="5"/><text x="12" y="91">43F 01 45</text></g>
+<g class="x"><rect y="73" width="96" height="26" rx="5"/><text x="12" y="91">0C1 FF FF</text></g>
+<g class="g" fill="none" stroke-width="2"><rect x="486" y="60" width="68" height="52" rx="7"/><path d="M520 34v26"/></g>
+<path class="v" d="M490 64h60" stroke-width="2"/>
+<text x="520" y="26" text-anchor="middle" font-size="12" letter-spacing="1.5" fill="#e6ecf0">DETECTOR</text>
+<g class="w"><text x="604" y="26" font-size="13" font-weight="700" letter-spacing="1.5">ANOMALY FLAGGED</text><circle cx="592" cy="22" r="4"/></g>
+</svg>

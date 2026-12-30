@@ -74,6 +74,11 @@ The full list is on [my portfolio](https://iam-muneeb-ur-rehman.github.io/).
 
 ## 📈 GitHub activity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iam-muneeb-ur-rehman/iam-muneeb-ur-rehman/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/iam-muneeb-ur-rehman/iam-muneeb-ur-rehman/output/snake-light.svg" width="100%" alt="Animation: a snake eats the squares of my contribution calendar">
+</picture>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=iam-muneeb-ur-rehman&background=0A1117&border=1D3B40&stroke=1D3B40&ring=3FC1B7&fire=FF7A45&currStreakNum=E6ECF0&sideNums=E6ECF0&currStreakLabel=3FC1B7&sideLabels=94A3AE&dates=94A3AE&border_radius=14" alt="Contribution streak">
 </p>
